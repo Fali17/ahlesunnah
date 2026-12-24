@@ -1,8 +1,8 @@
 ---
-layout: post
-title: "Good Answer For This Topic If Using The Word "Creator" For Allah Only"
-date: 2026-12-24 23:44:00 +0000
-tags: [Essay , Fiqh , Aqeedah]
+layout:post
+title:"Good Answer For This Topic If Using The Word "Creator" For Allah Only"
+date:2026-12-24 23:44:00 +0000
+tags:[Essay , Fiqh , Aqeedah]
 ---
 
 People said only Allah creates but we can make AI or something animated which might feel like out of nothing to some people.
@@ -14,6 +14,7 @@ Al-Azhair the great scholar of grammar said:
 Ibn al-Qayyim records:
 
 وقال الليث: رجل خالق، أي: صانع، وهن الخالقات: للنساء.
+
 **"Al-Layth said: A man is a khaliq, meaning a maker; and women are khaliqat."**
 
 He then explained the distinction between unrestricted and restricted use of the expression. So if the useage is restricted that he made something like how we cook etc in that restricted way not independent or divine attribution then there is no problem at all.
@@ -24,7 +25,7 @@ In **Surah Al Imran 3:49**, Isa says:
 
 **"I create for you from clay the form of a bird, then I breathe into it and it becomes a bird by Allah's permission."**
 
-Allah also says in **Surah al-Ma'idah 5:110:**
+Allah also says in **Surah al-Ma'idah 5:110**
 
 **Wa idh takhluqu min al-tini kahay'ati al-tayri bi-idhni.**
 
@@ -36,7 +37,7 @@ So it is incorrect to claim that the Arabic verb khalaqa can never be attributed
 
 **Surah al-Mu'minun 23:14** says:
 
-Fatabarak Allahu ahsanu al-khaliqin.
+**Fatabarak Allahu ahsanu al-khaliqin.**
 
 **"So blessed is Allah, the best of creators."**
 
