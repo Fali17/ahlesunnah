@@ -1,6 +1,6 @@
 ---
 layout: post
-title: " Good Answer For This Topic If Using The Word "Creator" For Allah Only"
+title: "Good Answer For This Topic If Using The Word "Creator" For Allah Only"
 date: 2024-10-08 22:02:00 +0000
 tags: [Essay , Fiqh , Aqeedah]
 ---
