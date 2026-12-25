@@ -12,7 +12,7 @@ People said only Allah creates, but we can make AI or something animated which m
 
 **Al-Azhair**, the great scholar of grammar, said:
 
- > ** " Khāliq means creator or craftsman. " ** 
+> " Khāliq means creator or craftsman. "  
 
 **Ibn al-Qayyim** records:
 
