@@ -18,7 +18,7 @@ People said only Allah creates, but we can make AI or something animated which m
 
 > وقال الليث: رجل خالق، أي: صانع، وهن الخالقات: للنساء.
 >
-> **"Al-Layth said: A man is a <em>khāliq</em>, meaning a maker; and women are <em>khāliqāt</em>."**
+> "**Al-Layth said: A man is a khāliq, meaning a maker; and women are khāliqāt.**"
 
 He then explained the distinction between unrestricted and restricted use of the expression. So if the usage is restricted — that he made something like how we cook, etc. — in that restricted way, not independent or with divine attribution, then there is no problem at all.
 
@@ -28,7 +28,7 @@ In **Sūrah Āl ʿImrān 3:49**, ʿĪsā says:
 
 > **أَنِّي أَخْلُقُ لَكُم مِّنَ الطِّينِ كَهَيْئَةِ الطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًا بِإِذْنِ اللَّهِ**
 >
-> **"I create for you from clay the form of a bird, then I breathe into it and it becomes a bird by Allah’s permission."**
+> "**I create for you from clay the form of a bird, then I breathe into it and it becomes a bird by Allah’s permission.**"
 
 Allah also says in **Sūrah al-Māʾidah 5:110**:
 
