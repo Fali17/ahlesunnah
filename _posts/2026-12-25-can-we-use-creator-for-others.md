@@ -12,13 +12,13 @@ People said only Allah creates, but we can make AI or something animated which m
 
 **Al-Azharī**, the great scholar of grammar, said:
 
-> **"Khāliq means creator or craftsman."**
+> <strong> " Khāliq means creator or craftsman." </strong>
 
 **Ibn al-Qayyim** records:
 
 > وقال الليث: رجل خالق، أي: صانع، وهن الخالقات: للنساء.
 >
-> "**Al-Layth said: A man is a khāliq, meaning a maker; and women are khāliqāt.**"
+> <strong> " Al-Layth said: A man is a khāliq, meaning a maker; and women are khāliqāt." </strong>
 
 He then explained the distinction between unrestricted and restricted use of the expression. So if the usage is restricted — that he made something like how we cook, etc. — in that restricted way, not independent or with divine attribution, then there is no problem at all.
 
