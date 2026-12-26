@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Can Only Allah Be Called "Creator" (Khaliq)? Islamic Ruling Explained"
+title: "Can Only Allah Be Called 'Creator' (Khaliq)? Islamic Ruling Explained"
 date: 2026-12-24 23:44:00 +0000
 tags: [Essay , Fiqh , Aqeedah]
 ---
