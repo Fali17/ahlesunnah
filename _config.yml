@@ -37,7 +37,7 @@ defaults:
       sitemap: false # Keeps utility pages out of sitemap.xml
 
 # Design Assets
-logo: "assets/logo.png"
+logo: "/assets/logo.png"
 
 # Performance Tuning (Tells GitHub to skip compiling local environment fluff)
 exclude:
