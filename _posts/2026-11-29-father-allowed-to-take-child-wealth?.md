@@ -4,8 +4,7 @@ title: "Can a Father Take His Child's Money in Islam? (Fiqh Ruling & Conditions)
 date: 2026-11-29 19:12:00 +0000
 tag: [Essay,Fiqh]
 ---
-
-Nah not really tbh if that son earns on his own and is living a private life then ofc no
+In Islamic jurisprudence (fiqh), a father cannot freely take the independent earnings of an adult child unless specific conditions of genuine financial need are met.
 
 But if that son is still a kid and his father takes some money he told that kid to save without even telling him then there is no harm in this
 
