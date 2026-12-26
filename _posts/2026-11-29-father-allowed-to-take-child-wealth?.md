@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Is the father allowed to take child's wealth"
+title: "Can a Father Take His Child's Money in Islam? (Fiqh Ruling & Conditions)"
 date: 2026-11-29 19:12:00 +0000
 tag: [Essay,Fiqh]
 ---
