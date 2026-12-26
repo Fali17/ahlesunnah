@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Ibn Arabi View On Secondary Causation"
+title: "Ibn Arabi on Secondary Causation (Asbab) in Islamic Theology"
 date: 2026-12-20 23:51:00 +0000
 tags: [Theology,Refutation ]
 ---
