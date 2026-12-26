@@ -1,5 +1,5 @@
 title: "Ahle Sunnah"
-description: "Ahle Sunnah publishes essays on aqidah, fiqh, tafsir,etc." 
+description: "Classical Islamic essays on Aqidah, Fiqh, Tafsir, and the Sunnah—explained clearly with traditional scholarship." 
 url: "https://fali17.github.io"
 baseurl: "/ahlesunnah"
 
@@ -27,10 +27,14 @@ plugins:
 
 defaults:
   - scope:
-      path: "_posts" # Applies to every file in your posts folder
+      path: "_posts"
     values:
-      layout: "post" # Automatically wraps them in your post.html layout
-
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      sitemap: false # Keeps utility pages out of sitemap.xml
 
 # Design Assets
 logo: "assets/logo.png"
