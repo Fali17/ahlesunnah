@@ -1,5 +1,5 @@
 title: "Ahle Sunnah"
-description: "Classical Islamic essays on Aqidah, Fiqh, Tafsir, and the Sunnah—explained clearly with traditional scholarship." 
+description: "Classical Islamic essays on Aqidah, Fiqh, Tafsir, and the Sunnah—explained clearly with traditional scholarship."
 url: "https://fali17.github.io"
 baseurl: "/ahlesunnah"
 
@@ -18,6 +18,10 @@ future: true
 paginate: 10
 paginate_path: "/page:num/"
 
+# Feed Configuration (Includes all posts so feed.xml works as a full sitemap)
+feed:
+  posts_limit: 100
+
 # Native Plugins supported natively by GitHub Pages
 plugins:
   - jekyll-paginate
@@ -30,11 +34,16 @@ defaults:
       path: "_posts"
     values:
       layout: "post"
+      author: "Ahle Sunnah"
   - scope:
       path: ""
       type: "pages"
     values:
       sitemap: false # Keeps utility pages out of sitemap.xml
+  - scope:
+      path: "index.html"
+    values:
+      sitemap: true
 
 # Design Assets
 logo: "/assets/logo.png"
@@ -49,3 +58,4 @@ exclude:
   - .sass-cache/
   - .jekyll-cache/
   - README.md
+
