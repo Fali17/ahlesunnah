@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://github.io
+Sitemap: https://fali17.github.io/ahlesunnah/feed.xml
