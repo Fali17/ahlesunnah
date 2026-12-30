@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Post Archives
-permalink: archive
+permalink: /archive/
 ---
 
 <style>
@@ -17,14 +17,14 @@ permalink: archive
     font-size: 17px;
     font-weight: 600;
     color: var(--text) !important;
-    text-decoration: none !important; /* Strips default browser link underline lines */
+    text-decoration: none !important;
     transition: color 0.2s ease;
   }
   
   /* Adds a smooth focus or active color shift effect upon cursor hover actions */
   .archive-item-title-wrap a:hover {
     color: var(--primary) !important;
-    text-decoration: none !important; /* Forces underline to stay hidden on hover layout states */
+    text-decoration: none !important;
   }
 
   /* Tag filter styling built around your theme variables */
@@ -87,7 +87,7 @@ permalink: archive
     </div>
   </div>
 
-  <div class="archive-wrapper" style="display: flex; flex-direction: column; gap: 16px;color : var(--accent);font-size:18px;font-weight:600;">
+  <div class="archive-wrapper" style="display: flex; flex-direction: column; gap: 16px; color: var(--accent); font-size: 18px; font-weight: 600;">
     {% for post in site.posts %}
       {% capture current_year %}{{ post.date | date: "%Y" }}{% endcapture %}
       {% capture current_month %}{{ post.date | date: "%B" }}{% endcapture %}
@@ -95,11 +95,11 @@ permalink: archive
       <!-- YEAR ACCORDION -->
       {% if current_year != last_year %}
         {% unless forloop.first %}
-            </div></details></details>
+            </div></details></div></details>
         {% endunless %}
-        <details class="archive-year-accordion" {% if forloop.first %}open{% endif %}>
+        <details class="archive-year-accordion" open>
           <summary class="archive-year-title"><span>🗓️ {{ current_year }}</span><span class="accordion-arrow">▼</span></summary>
-          <div class="archive-year-content" style="padding: 10px 20px 24px; display: flex; flex-direction: column; gap: 12px;color: var(--accent);font-size:18px;font-weight:600;">
+          <div class="archive-year-content" style="padding: 10px 20px 24px; display: flex; flex-direction: column; gap: 12px; color: var(--accent); font-size: 18px; font-weight: 600;">
         {% assign last_month = nil %}
       {% endif %}
 
@@ -108,7 +108,7 @@ permalink: archive
         {% if last_month != nil %}
             </div></details>
         {% endif %}
-        <details class="archive-month-accordion" {% if forloop.first %}open{% endif %} style="margin-top: 8px;">
+        <details class="archive-month-accordion" open style="margin-top: 8px;">
           <summary class="archive-month-title" style="font-size: 18px; color: var(--accent); font-weight: 600; cursor: pointer; list-style: none; padding: 6px 0; display: flex; justify-content: space-between;">
             <span>{{ current_month }}</span><span class="month-arrow" style="font-size: 12px;">▼</span>
           </summary>
@@ -147,12 +147,11 @@ permalink: archive
     });
 
     function filterArchiveLayout() {
-      // Find all target checked strings
       const checkedTags = Array.from(checkboxes)
                                .filter(i => i.checked)
                                .map(i => i.value);
 
-      // Step 1: Filter individual articles rows
+      // Step 1: Filter individual article rows
       postRows.forEach(row => {
         const rowTagsStr = row.getAttribute("data-tags") || "";
         const rowTags = rowTagsStr.trim().split(" ");
@@ -160,7 +159,6 @@ permalink: archive
         if (checkedTags.length === 0) {
           row.style.display = "flex";
         } else {
-          // Checks if every checked tag exists in the target article data configuration
           const matchAll = checkedTags.every(t => rowTags.includes(t));
           row.style.display = matchAll ? "flex" : "none";
         }
@@ -170,8 +168,6 @@ permalink: archive
       monthAccordions.forEach(month => {
         const totalPosts = month.querySelectorAll(".archive-item-row");
         const visiblePosts = Array.from(totalPosts).filter(r => r.style.display !== "none");
-        
-        // Hide entire month section container if no match criteria rules met
         month.style.display = visiblePosts.length > 0 ? "block" : "none";
       });
 
@@ -179,8 +175,6 @@ permalink: archive
       yearAccordions.forEach(year => {
         const totalMonths = year.querySelectorAll(".archive-month-accordion");
         const visibleMonths = Array.from(totalMonths).filter(m => m.style.display !== "none");
-        
-        // Hide entire year container block if empty of valid results rows
         year.style.display = visibleMonths.length > 0 ? "block" : "none";
       });
     }
